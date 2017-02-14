@@ -22,26 +22,26 @@ REQUIREMENTS
 ==============
 
 - Flow Statistics
-  - List of Flow Entries per device every X time units
-  - Dump of the Flow Table of each device on a given date in the past
-  - Number of simultaneous flows per device in a determined point in time (device == data_path_id)
-  - Number of simultaneous flows per network  in a determined point in time (sum of all devices' flows)
-  - Flow duration (to identify flapping flows)
-  - Flow countersal
-  - Path trace
+    - List of Flow Entries per device every X time units
+    - Dump of the Flow Table of each device on a given date in the past
+    - Number of simultaneous flows per device in a determined point in time (device == data_path_id)
+    - Number of simultaneous flows per network  in a determined point in time (sum of all devices' flows)
+    - Flow duration (to identify flapping flows)
+    - Flow countersal
+    - Path trace
 - Packet Statistics
-  - Rate of FlowMods per interval (per switch?)
-  - Rate of PacketOuts per interval (per switch?)
-  - Rate of StatsRequest per interval (per switch?
+    - Rate of FlowMods per interval (per switch?)
+    - Rate of PacketOuts per interval (per switch?)
+    - Rate of StatsRequest per interval (per switch?
 - Keep an histogram of sensible header info. Ex: which OF header types were used, etc.
-  - Also keep an histogram of (control) messages order. (maybe a certain sequence of control messages may freeze the device, but it may not be the case if it happened before)
+    - Also keep an histogram of (control) messages order. (maybe a certain sequence of control messages may freeze the device, but it may not be the case if it happened before)
 - Switch's CPU and Memory Utilization (what about the controller? does make sense to monitor controller resource usage? - yes!!)
 - Port Status (and possible status changes) for each device
 - Device's flow version
 - Classification of statistics according to their domain (controller) (what are the possible domains to be evaluated?)
 - Persistent back-end customization (time series)
-  - Possibility to use relational (MariaDB, Oracle, etc) or non-relational (MongoDB, plain text) storage
-  - Scalable back-end to support thousands of entries 
+    - Possibility to use relational (MariaDB, Oracle, etc) or non-relational (MongoDB, plain text) storage
+    - Scalable back-end to support thousands of entries 
 
 SOLUTION
 =========
